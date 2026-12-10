@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Etika | Pikir Dulu, Baru Klik</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="brand">CyberEtika</a>
+    <nav>
+      <a href="#kuis">Kuis</a>
+      <a href="#prinsip">Prinsip</a>
+      <a href="#panduan">Panduan</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Pikir dulu, baru klik.</h1>
+        <p class="intro">Cyber etika adalah sopan santun dan tanggung jawab saat memakai internet. Di balik setiap layar ada orang sungguhan. Coba uji pilihanmu.</p>
+      </div>
+
+      <div class="quiz" id="kuis">
+        <p id="progress"></p>
+        <h2 id="question"></h2>
+        <div id="options"></div>
+        <p id="feedback" aria-live="polite"></p>
+        <button id="next" class="next" hidden></button>
+      </div>
+    </section>
+
+    <section id="prinsip">
+      <h2>Empat prinsip dasar</h2>
+      <dl class="principles">
+        <div><dt>Hormati orang lain</dt><dd>Tulis komentar seperti kamu bicara langsung di depan orangnya.</dd></div>
+        <div><dt>Jaga privasi</dt><dd>Jangan bagikan data, foto, atau percakapan orang lain tanpa izin.</dd></div>
+        <div><dt>Jujur soal informasi</dt><dd>Periksa sumber dan tanggal berita sebelum meneruskannya.</dd></div>
+        <div><dt>Hargai karya</dt><dd>Cantumkan pembuatnya dan patuhi lisensi gambar, musik, atau kode.</dd></div>
+      </dl>
+    </section>
+
+    <section id="panduan" class="guide">
+      <div>
+        <h2>Lakukan</h2>
+        <ul>
+          <li>Pakai kata sandi unik dan verifikasi dua langkah</li>
+          <li>Minta izin sebelum mengunggah foto teman</li>
+          <li>Laporkan akun yang merundung atau menipu</li>
+        </ul>
+      </div>
+      <div class="dont">
+        <h2>Hindari</h2>
+        <ul>
+          <li>Menyebarkan hoaks atau ujaran kebencian</li>
+          <li>Masuk ke akun atau sistem tanpa izin</li>
+          <li>Membajak perangkat lunak dan karya orang</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>Jejak digital sulit dihapus. Tinggalkan jejak yang baik.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
